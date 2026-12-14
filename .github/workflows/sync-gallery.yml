@@ -17,10 +17,10 @@ jobs:
   sync-gallery:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out portfolio branch
+      - name: Check out workflow branch
         uses: actions/checkout@v4
         with:
-          ref: portfolio-refresh
+          ref: ${{ github.ref_name }}
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
@@ -44,4 +44,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add gallery.json
           git commit -m "Sync Drive photo gallery"
-          git push origin HEAD:portfolio-refresh
+          git push origin "HEAD:$GITHUB_REF_NAME"
