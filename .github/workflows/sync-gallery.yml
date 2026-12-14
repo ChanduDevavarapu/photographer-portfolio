@@ -1,0 +1,47 @@
+name: Sync Drive photo gallery
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [portfolio-refresh]
+    paths:
+      - '.github/workflows/sync-gallery.yml'
+      - 'scripts/sync-gallery.mjs'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-gallery:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out workflow branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read photo list from Drive
+        env:
+          DRIVE_GALLERY_KEY: ${{ secrets.DRIVE_GALLERY_KEY }}
+        run: |
+          if [ -z "$DRIVE_GALLERY_KEY" ]; then
+            echo "DRIVE_GALLERY_KEY secret is not set yet; skipping gallery sync."
+            exit 0
+          fi
+          node scripts/sync-gallery.mjs
+      - name: Save updated gallery list
+        run: |
+          if git diff --quiet -- gallery.json; then
+            echo "Gallery list is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gallery.json
+          git commit -m "Sync Drive photo gallery"
+          git push origin "HEAD:$GITHUB_REF_NAME"

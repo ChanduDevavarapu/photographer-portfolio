@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11120f">
+  <meta name="description" content="Chandu Devavarapu — creative technologist exploring immersive experiences, games, 3D, and photography.">
+  <title>Chandu Devavarapu — Creative Technology & Photography</title>
+  <style>
+    :root{color-scheme:dark;--bg:#11120f;--panel:#191a16;--ink:#f4f1e8;--muted:#aaa99e;--line:#35362f;--accent:#d6ef82;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}.skip{position:absolute;left:-9999px;top:8px;background:var(--accent);color:#111;padding:10px 14px;z-index:5}.skip:focus{left:12px}.topbar{position:sticky;top:0;z-index:4;background:#11120fef;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{text-decoration:none;font-weight:700;letter-spacing:.02em}.links{display:flex;gap:clamp(16px,3vw,34px);align-items:center}.links a{text-decoration:none;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--ink)}.hero{padding:clamp(76px,12vw,150px) 0 86px;max-width:920px}.eyebrow,.kicker{color:var(--accent);text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:700}.hero h1{font:clamp(3rem,8vw,6.7rem)/.98 var(--serif);letter-spacing:-.055em;margin:22px 0 24px;max-width:900px}.hero p{color:#cecdc4;font-size:clamp(1.05rem,2vw,1.28rem);max-width:680px;margin:0}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:700}.button.primary{background:var(--accent);border-color:var(--accent);color:#191a16}.button:hover{transform:translateY(-1px)}section{padding:72px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}.section-head h2{font:clamp(2rem,4vw,3.2rem)/1 var(--serif);letter-spacing:-.035em;margin:10px 0 0}.section-head p{color:var(--muted);max-width:440px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;min-width:0}.project-art{height:220px;display:grid;place-items:center;background:radial-gradient(ellipse at 35% 35%,#53623a 0,#272e22 35%,#191a16 72%);color:#e5edcf;font:italic 2.4rem var(--serif)}.card:nth-child(2) .project-art{background:radial-gradient(ellipse at 70% 30%,#70563e 0,#30271f 36%,#191a16 72%)}.card:nth-child(3) .project-art{background:radial-gradient(ellipse at 35% 65%,#3d6871 0,#202e30 40%,#191a16 72%)}.card-body{padding:20px}.card h3{font:1.35rem var(--serif);margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:.95rem}.tags{font-size:.75rem;color:var(--accent);letter-spacing:.06em;text-transform:uppercase;margin-top:16px}.empty-note{padding:18px 20px;color:var(--muted);border:1px dashed #55564c;border-radius:12px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.photo{display:block;position:relative;overflow:hidden;background:#252620;border-radius:12px;aspect-ratio:4/3}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.photo:hover img{transform:scale(1.035)}.photo figcaption{position:absolute;inset:auto 0 0;padding:36px 12px 10px;background:linear-gradient(transparent,#000b);font-size:.8rem;overflow-wrap:anywhere}.status{color:var(--muted);min-height:24px;margin:0 0 16px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}.about-grid p{color:#cecdc4;margin:0}.skills{display:flex;flex-wrap:wrap;gap:9px;align-content:start}.skills span{padding:8px 12px;border:1px solid var(--line);border-radius:99px;color:var(--muted);font-size:.88rem}.contact-box{background:var(--accent);color:#1b1c17;border-radius:18px;padding:clamp(24px,5vw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px}.contact-box h2{font:clamp(2rem,4vw,3rem)/1 var(--serif);margin:0 0 12px}.contact-box p{margin:0;max-width:560px}.contact-box .button{border-color:#222;background:#222;color:#fff;white-space:nowrap}footer{padding:28px 0 40px;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:760px){.wrap{width:min(100% - 32px,600px)}.nav{min-height:64px;align-items:flex-start;padding:15px 0;flex-direction:column;gap:10px}.links{width:100%;justify-content:space-between;gap:8px}.links a{font-size:.82rem}.hero{padding:76px 0 64px}.grid{grid-template-columns:1fr}.project-art{height:200px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding:56px 0}.section-head{align-items:flex-start;flex-direction:column}.about-grid{grid-template-columns:1fr;gap:24px}.contact-box{align-items:flex-start;flex-direction:column}}
+    @media(max-width:420px){.gallery{grid-template-columns:1fr}.hero h1{font-size:3.3rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar"><nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home">CHANDU DEVAVARAPU</a>
+    <div class="links"><a href="#projects">Projects</a><a href="#photography">Photography</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  </nav></header>
+  <main id="main">
+    <div class="wrap" id="home"><div class="hero">
+      <div class="eyebrow">Creative technology · Interactive media</div>
+      <h1>Building worlds, one idea at a time.</h1>
+      <p>Hi, I’m Chandu. I explore AR/VR, 3D modeling, and games, bringing a photographer’s eye for composition and visual storytelling to the experiences I create.</p>
+      <div class="actions"><a class="button primary" href="#projects">Explore my projects <span aria-hidden="true">↘</span></a><a class="button" href="#photography">View photography</a></div>
+    </div></div>
+    <section id="projects"><div class="wrap">
+      <div class="section-head"><div><div class="kicker">Selected work</div><h2>Projects</h2></div><p>Coursework and experiments across immersive media, real-time 3D, and play.</p></div>
+      <div class="grid">
+        <article class="card"><div class="project-art" aria-hidden="true">XR</div><div class="card-body"><h3>AR / VR experience</h3><p>An immersive project showcasing the concept, interaction design, build process, and demo.</p><div class="tags">Immersive · Prototype</div></div></article>
+        <article class="card"><div class="project-art" aria-hidden="true">GAME</div><div class="card-body"><h3>Game project</h3><p>A game project presented through its core idea, gameplay, tools, and my contribution.</p><div class="tags">Game development · Creative prototype</div></div></article>
+        <article class="card"><div class="project-art" aria-hidden="true">3D</div><div class="card-body"><h3>3D modeling</h3><p>A 3D modeling project shown through final renders and selected process views.</p><div class="tags">3D · Modeling</div></div></article>
+      </div>
+    </div></section>
+    <section id="photography"><div class="wrap">
+      <div class="section-head"><div><div class="kicker">A visual practice</div><h2>Photography</h2></div><p>A separate gallery for the moments and places that shape how I see.</p></div>
+      <p id="gallery-status" class="status" role="status" aria-live="polite">The gallery will load photos from the Portfolio Gallery Drive folder.</p>
+      <div id="gallery" class="gallery" aria-label="Photography gallery"></div>
+    </div></section>
+    <section id="about"><div class="wrap">
+      <div class="section-head"><div><div class="kicker">A little about me</div><h2>Curious by design.</h2></div></div>
+      <div class="about-grid"><p>I build interactive experiences that feel clear, useful, and memorable. Photography has taught me to pay attention to framing, light, and detail; I bring that same care to digital worlds and prototypes.</p><div class="skills" aria-label="Areas of interest"><span>AR / VR</span><span>Game development</span><span>3D modeling</span><span>Photography</span><span>Visual storytelling</span></div></div>
+    </div></section>
+    <section id="contact"><div class="wrap"><div class="contact-box"><div><h2>Let’s make something.</h2><p>I’m exploring internship and early-career opportunities in creative technology, immersive media, games, and 3D.</p></div><a class="button" href="mailto:devavarupu22@gmail.com">Email me <span aria-hidden="true">↗</span></a></div></div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Chandu Devavarapu</span><span>Made with curiosity and care.</span></footer>
+  <script>
+    // The gallery manifest is generated by GitHub Actions; no API key is exposed in this page.
+    const DRIVE_API_KEY = 'PASTE_RESTRICTED_DRIVE_API_KEY_HERE';
+    const DRIVE_FOLDER_ID = '19Z3V09YLHzY21VK9JhiJ8oGm2qN4kNrz';
+    const gallery = document.querySelector('#gallery');
+    const status = document.querySelector('#gallery-status');
+    document.querySelector('#year').textContent = new Date().getFullYear();
+
+    async function loadGallery() {
+      if (false) {
+        status.textContent = 'Drive gallery is ready to connect. Add the restricted API key to load your photos.';
+        return;
+      }
+      status.textContent = 'Loading photos…';
+      const params = new URLSearchParams({
+        q: `'${DRIVE_FOLDER_ID}' in parents and trashed = false and mimeType contains 'image/'`,
+        fields: 'nextPageToken,files(id,name,mimeType)',
+        pageSize: '100',
+        orderBy: 'name',
+        key: DRIVE_API_KEY
+      });
+      try {
+        const response = await fetch('./gallery.json', { cache: 'no-store' });
+        if (!response.ok) throw new Error(`Gallery list returned ${response.status}`);
+        const data = await response.json();
+        const photos = (data.photos || []).filter(file => file.mimeType && file.mimeType.startsWith('image/'));
+        if (!photos.length) { status.textContent = 'No images found yet. Add photos to the shared Portfolio Gallery folder.'; return; }
+        gallery.replaceChildren(...photos.map(photo => {
+          const figure = document.createElement('figure');
+          figure.className = 'photo';
+          const link = document.createElement('a');
+          link.href = `https://drive.google.com/file/d/${encodeURIComponent(photo.id)}/view`;
+          link.target = '_blank'; link.rel = 'noopener noreferrer';
+          link.setAttribute('aria-label', `Open ${photo.name} in Google Drive`);
+          const image = document.createElement('img');
+          image.src = `https://drive.google.com/thumbnail?id=${encodeURIComponent(photo.id)}&sz=w1200`;
+          image.alt = photo.name.replace(/\.[^.]+$/, '').replace(/[-_]/g, ' ');
+          image.loading = 'lazy'; image.decoding = 'async';
+          image.addEventListener('error', () => { figure.remove(); status.textContent = 'Some Drive previews could not load. Open the image in Drive or check its sharing settings.'; }, { once: true });
+          const caption = document.createElement('figcaption'); caption.textContent = image.alt || 'Photography';
+          link.append(image, caption); figure.append(link); return figure;
+        }));
+        status.textContent = `${photos.length} photo${photos.length === 1 ? '' : 's'} in the gallery.`;
+      } catch (error) {
+        console.error(error);
+        status.textContent = 'Photos could not be loaded. The gallery list may not be published yet or the Drive folder sharing may need checking.';
+      }
+    }
+    loadGallery();
+  </script>
+</body>
+</html>
