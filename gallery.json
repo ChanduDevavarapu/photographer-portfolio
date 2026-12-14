@@ -1,3 +1,24 @@
 {
-  "photos": []
+  "photos": [
+    {
+      "id": "16AcpKyD3PtegVSpgDWc8gTPyUKZhtrw9",
+      "name": "HMT BY DARK.jpg",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "id": "1uRvXGUbaoWyFVKpRN8QkvLJpCbNuk9jc",
+      "name": "IMG_20240510_120344 (1).jpg",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "id": "1IiH1iifNKGOswB4Avrt4CbDrFqxyddSP",
+      "name": "NEAR HOSTEL.jpg",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "id": "18i2u3x_ue0yIvVfx9ExVxTFwRTG9SzhZ",
+      "name": "sketch1673924343946 (1).jpg",
+      "mimeType": "image/jpeg"
+    }
+  ]
 }
